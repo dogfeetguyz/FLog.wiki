@@ -11,6 +11,7 @@
   - [Timeline](Timeline)
   - [TimelineModel](TimelineModel)
   - [Unit](Unit)
+  - [Unit.Slot](Unit_Slot)
 
 </details>
 

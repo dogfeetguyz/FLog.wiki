@@ -1,6 +1,6 @@
 # Unit
 
-Unit is used for choose the unit of weight between kg and lb
+Unit is used to choose the unit of weight between kg and lb
 
 ``` swift
 public enum Unit
@@ -9,6 +9,10 @@ public enum Unit
 ## Inheritance
 
 `Int`
+
+## Nested Types
+
+[`Unit.Slot`](Unit_Slot)
 
 ## Enumeration Cases
 
