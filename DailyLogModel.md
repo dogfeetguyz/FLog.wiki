@@ -3,8 +3,12 @@
 Structure that is used for holding Daily log data.
 
 ``` swift
-public struct DailyLogModel
+public class DailyLogModel: ViperEntity
 ```
+
+## Inheritance
+
+[`ViperView.ViperInteractorInput.ViperInteractorInput.ViperInteractorOutput.ViperPresenter.ViperEntity`](ViperView_ViperInteractorInput_ViperInteractorInput_ViperInteractorOutput_ViperPresenter_ViperEntity)
 
 ## Properties
 

@@ -3,8 +3,12 @@
 Structure that is used for holding Main Routine data.
 
 ``` swift
-public struct MainRoutineModel
+public class MainRoutineModel: ViperEntity
 ```
+
+## Inheritance
+
+[`ViperView.ViperInteractorInput.ViperInteractorInput.ViperInteractorOutput.ViperPresenter.ViperEntity`](ViperView_ViperInteractorInput_ViperInteractorInput_ViperInteractorOutput_ViperPresenter_ViperEntity)
 
 ## Properties
 
