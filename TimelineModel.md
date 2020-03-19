@@ -3,12 +3,8 @@
 Structure that is used for holding Timeline Data.
 
 ``` swift
-public class TimelineModel: ViperEntity
+public struct TimelineModel
 ```
-
-## Inheritance
-
-[`ViperView.ViperInteractorInput.ViperInteractorInput.ViperInteractorOutput.ViperPresenter.ViperEntity`](ViperView_ViperInteractorInput_ViperInteractorInput_ViperInteractorOutput_ViperPresenter_ViperEntity)
 
 ## Properties
 

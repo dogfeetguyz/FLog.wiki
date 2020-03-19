@@ -3,12 +3,8 @@
 Structure that is used for holding Routine Best Data.
 
 ``` swift
-public class RoutineBestModel: ViperEntity
+public struct RoutineBestModel
 ```
-
-## Inheritance
-
-[`ViperView.ViperInteractorInput.ViperInteractorInput.ViperInteractorOutput.ViperPresenter.ViperEntity`](ViperView_ViperInteractorInput_ViperInteractorInput_ViperInteractorOutput_ViperPresenter_ViperEntity)
 
 ## Properties
 

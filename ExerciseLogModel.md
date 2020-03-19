@@ -3,12 +3,8 @@
 Structure that is used for holding Exercise log data.
 
 ``` swift
-public class ExerciseLogModel: ViperEntity
+public struct ExerciseLogModel
 ```
-
-## Inheritance
-
-[`ViperView.ViperInteractorInput.ViperInteractorInput.ViperInteractorOutput.ViperPresenter.ViperEntity`](ViperView_ViperInteractorInput_ViperInteractorInput_ViperInteractorOutput_ViperPresenter_ViperEntity)
 
 ## Properties
 
