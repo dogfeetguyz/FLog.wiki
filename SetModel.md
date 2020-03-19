@@ -3,8 +3,12 @@
 Structure that is used for holding Set Data.
 
 ``` swift
-public struct SetModel
+public class SetModel: ViperEntity
 ```
+
+## Inheritance
+
+[`ViperView.ViperInteractorInput.ViperInteractorInput.ViperInteractorOutput.ViperPresenter.ViperEntity`](ViperView_ViperInteractorInput_ViperInteractorInput_ViperInteractorOutput_ViperPresenter_ViperEntity)
 
 ## Properties
 
